@@ -22,7 +22,17 @@ async function getJson(url, extra = {}) {
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return r.json();
 }
-
+// 知乎等站的 id 是 19 位雪花号，JSON.parse 会当成 double 丢精度，
+// 所以先把 16 位以上的整数字面量改写成字符串再解析。
+async function getJsonBig(url, extra = {}) {
+  const r = await fetch(url, {
+    headers: { 'user-agent': UA, accept: 'application/json,text/plain,*/*', 'accept-language': 'zh-CN,zh;q=0.9', ...extra },
+  });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  const txt = await r.text();
+  const safe = txt.replace(/([:\[,]\s*)(\d{16,})(?=\s*[,}\]])/g, '$1"$2"');
+  return JSON.parse(safe);
+}
 async function getText(url) {
   const r = await fetch(url, {
     headers: { 'user-agent': UA, accept: 'application/rss+xml,application/xml,text/xml,*/*', 'accept-language': 'zh-CN,zh;q=0.9' },
@@ -71,7 +81,7 @@ async function bili() {
 }
 
 async function baidu() {
-  const j = await getJson('https://top.baidu.com/api/board?platform=wise&tab=realtime');
+ const j = await getJsonBig('https://api.zhihu.com/topstory/hot-lists/total?limit=50');
   const found = [];
   const walk = node => {
     if (!node || typeof node !== 'object' || found.length >= 30) return;
