@@ -22,6 +22,7 @@ async function getJson(url, extra = {}) {
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return r.json();
 }
+
 // 知乎等站的 id 是 19 位雪花号，JSON.parse 会当成 double 丢精度，
 // 所以先把 16 位以上的整数字面量改写成字符串再解析。
 async function getJsonBig(url, extra = {}) {
@@ -33,6 +34,7 @@ async function getJsonBig(url, extra = {}) {
   const safe = txt.replace(/([:\[,]\s*)(\d{16,})(?=\s*[,}\]])/g, '$1"$2"');
   return JSON.parse(safe);
 }
+
 async function getText(url) {
   const r = await fetch(url, {
     headers: { 'user-agent': UA, accept: 'application/rss+xml,application/xml,text/xml,*/*', 'accept-language': 'zh-CN,zh;q=0.9' },
@@ -56,7 +58,7 @@ async function weibo() {
 }
 
 async function zhihu() {
-  const j = await getJson('https://api.zhihu.com/topstory/hot-lists/total?limit=50');
+  const j = await getJsonBig('https://api.zhihu.com/topstory/hot-lists/total?limit=50');
   return (j?.data || []).slice(0, 40).map((x, i) => {
     const t = x.target || {};
     const id = String(t.id || '').replace(/\D/g, '');
@@ -81,7 +83,7 @@ async function bili() {
 }
 
 async function baidu() {
- const j = await getJsonBig('https://api.zhihu.com/topstory/hot-lists/total?limit=50');
+  const j = await getJson('https://top.baidu.com/api/board?platform=wise&tab=realtime');
   const found = [];
   const walk = node => {
     if (!node || typeof node !== 'object' || found.length >= 30) return;
