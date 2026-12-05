@@ -226,5 +226,6 @@
   "Make Me a Million-Bench: a benchmark where AIs build companies in the real world": "Make Me a Million-Bench：一个让人工智能在现实世界中创立公司的基准测试",
   "BetterSPICE is a free, open-source SPICE circuit simulator": "BetterSPICE 是一款免费的开源 SPICE 电路仿真器",
   "The Demise of Deno": "Deno 的消亡",
-  "Boris and Tibo: Silicon Valley Embraces the Franchise Player": "Boris和Tibo：硅谷拥抱特许经营者"
+  "Boris and Tibo: Silicon Valley Embraces the Franchise Player": "Boris和Tibo：硅谷拥抱特许经营者",
+  "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA": "构建 Z86：在 FPGA 上实施乱序 x86 CPU 的经验教训"
 }
