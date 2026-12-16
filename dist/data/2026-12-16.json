@@ -1,0 +1,1570 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16 08:47",
+  "sources": [
+    "微博",
+    "知乎",
+    "B站",
+    "百度",
+    "HN",
+    "IT之家",
+    "少数派",
+    "钛媒体"
+  ],
+  "total": 198,
+  "categories": {
+    "社会/民生": 62,
+    "财经/商业": 15,
+    "科技/AI": 81,
+    "国际": 10,
+    "游戏/动漫": 25,
+    "体育": 4,
+    "娱乐/明星": 1
+  },
+  "items": [
+    {
+      "source": "微博",
+      "rank": 1,
+      "title": "红果免广告费变回原价谁还能用得起",
+      "heat": 1160178,
+      "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C%E5%85%8D%E5%B9%BF%E5%91%8A%E8%B4%B9%E5%8F%98%E5%9B%9E%E5%8E%9F%E4%BB%B7%E8%B0%81%E8%BF%98%E8%83%BD%E7%94%A8%E5%BE%97%E8%B5%B7"
+    },
+    {
+      "source": "微博",
+      "rank": 2,
+      "title": "豆包APP图标更新",
+      "heat": 849625,
+      "url": "https://s.weibo.com/weibo?q=%E8%B1%86%E5%8C%85APP%E5%9B%BE%E6%A0%87%E6%9B%B4%E6%96%B0"
+    },
+    {
+      "source": "微博",
+      "rank": 3,
+      "title": "中国农产品进口的G20朋友圈",
+      "heat": 648798,
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%86%9C%E4%BA%A7%E5%93%81%E8%BF%9B%E5%8F%A3%E7%9A%84G20%E6%9C%8B%E5%8F%8B%E5%9C%88"
+    },
+    {
+      "source": "微博",
+      "rank": 4,
+      "title": "问界新M7售价28.98万起",
+      "heat": 584094,
+      "url": "https://s.weibo.com/weibo?q=%E9%97%AE%E7%95%8C%E6%96%B0M7%E5%94%AE%E4%BB%B728.98%E4%B8%87%E8%B5%B7"
+    },
+    {
+      "source": "微博",
+      "rank": 5,
+      "title": "原研药市场将发生哪些变化",
+      "heat": 340679,
+      "url": "https://s.weibo.com/weibo?q=%E5%8E%9F%E7%A0%94%E8%8D%AF%E5%B8%82%E5%9C%BA%E5%B0%86%E5%8F%91%E7%94%9F%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96"
+    },
+    {
+      "source": "微博",
+      "rank": 6,
+      "title": "复联5口碑",
+      "heat": 313229,
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91"
+    },
+    {
+      "source": "微博",
+      "rank": 7,
+      "title": "现在就出发5",
+      "heat": 303226,
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%915"
+    },
+    {
+      "source": "微博",
+      "rank": 8,
+      "title": "G20多国领导人晒与中国领导人合照",
+      "heat": 222954,
+      "url": "https://s.weibo.com/weibo?q=G20%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%99%92%E4%B8%8E%E4%B8%AD%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%90%88%E7%85%A7"
+    },
+    {
+      "source": "微博",
+      "rank": 9,
+      "title": "复联5",
+      "heat": 222948,
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945"
+    },
+    {
+      "source": "微博",
+      "rank": 10,
+      "title": "新国标充电宝卖到400元",
+      "heat": 222899,
+      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E5%9B%BD%E6%A0%87%E5%85%85%E7%94%B5%E5%AE%9D%E5%8D%96%E5%88%B0400%E5%85%83"
+    },
+    {
+      "source": "微博",
+      "rank": 11,
+      "title": "问界新M7老车主悔买早了",
+      "heat": 222881,
+      "url": "https://s.weibo.com/weibo?q=%E9%97%AE%E7%95%8C%E6%96%B0M7%E8%80%81%E8%BD%A6%E4%B8%BB%E6%82%94%E4%B9%B0%E6%97%A9%E4%BA%86"
+    },
+    {
+      "source": "微博",
+      "rank": 12,
+      "title": "王楚然刮彩票中20万第一想法",
+      "heat": 222860,
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%88%AE%E5%BD%A9%E7%A5%A8%E4%B8%AD20%E4%B8%87%E7%AC%AC%E4%B8%80%E6%83%B3%E6%B3%95"
+    },
+    {
+      "source": "微博",
+      "rank": 13,
+      "title": "水均益后悔把孩子送去加拿大读书",
+      "heat": 222818,
+      "url": "https://s.weibo.com/weibo?q=%E6%B0%B4%E5%9D%87%E7%9B%8A%E5%90%8E%E6%82%94%E6%8A%8A%E5%AD%A9%E5%AD%90%E9%80%81%E5%8E%BB%E5%8A%A0%E6%8B%BF%E5%A4%A7%E8%AF%BB%E4%B9%A6"
+    },
+    {
+      "source": "微博",
+      "rank": 14,
+      "title": "景甜非常具象的人间富贵花",
+      "heat": 222784,
+      "url": "https://s.weibo.com/weibo?q=%E6%99%AF%E7%94%9C%E9%9D%9E%E5%B8%B8%E5%85%B7%E8%B1%A1%E7%9A%84%E4%BA%BA%E9%97%B4%E5%AF%8C%E8%B4%B5%E8%8A%B1"
+    },
+    {
+      "source": "微博",
+      "rank": 15,
+      "title": "马天宇的栅栏为王子璇打开了",
+      "heat": 222759,
+      "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%9A%84%E6%A0%85%E6%A0%8F%E4%B8%BA%E7%8E%8B%E5%AD%90%E7%92%87%E6%89%93%E5%BC%80%E4%BA%86"
+    },
+    {
+      "source": "微博",
+      "rank": 16,
+      "title": "60万的保时捷卖13万都没人要",
+      "heat": 222728,
+      "url": "https://s.weibo.com/weibo?q=60%E4%B8%87%E7%9A%84%E4%BF%9D%E6%97%B6%E6%8D%B7%E5%8D%9613%E4%B8%87%E9%83%BD%E6%B2%A1%E4%BA%BA%E8%A6%81"
+    },
+    {
+      "source": "微博",
+      "rank": 17,
+      "title": "井柏然没有否认有老婆",
+      "heat": 222700,
+      "url": "https://s.weibo.com/weibo?q=%E4%BA%95%E6%9F%8F%E7%84%B6%E6%B2%A1%E6%9C%89%E5%90%A6%E8%AE%A4%E6%9C%89%E8%80%81%E5%A9%86"
+    },
+    {
+      "source": "微博",
+      "rank": 18,
+      "title": "花稚",
+      "heat": 222667,
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%B1%E7%A8%9A"
+    },
+    {
+      "source": "微博",
+      "rank": 19,
+      "title": "英伟达总市值蒸发2.9万亿美元",
+      "heat": 222635,
+      "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%80%BB%E5%B8%82%E5%80%BC%E8%92%B8%E5%8F%912.9%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83"
+    },
+    {
+      "source": "微博",
+      "rank": 20,
+      "title": "1米48妈妈带1米72女儿打针被当小孩",
+      "heat": 222612,
+      "url": "https://s.weibo.com/weibo?q=1%E7%B1%B348%E5%A6%88%E5%A6%88%E5%B8%A61%E7%B1%B372%E5%A5%B3%E5%84%BF%E6%89%93%E9%92%88%E8%A2%AB%E5%BD%93%E5%B0%8F%E5%AD%A9"
+    },
+    {
+      "source": "微博",
+      "rank": 21,
+      "title": "睿宝辉宝抵达绵阳基地画面",
+      "heat": 222575,
+      "url": "https://s.weibo.com/weibo?q=%E7%9D%BF%E5%AE%9D%E8%BE%89%E5%AE%9D%E6%8A%B5%E8%BE%BE%E7%BB%B5%E9%98%B3%E5%9F%BA%E5%9C%B0%E7%94%BB%E9%9D%A2"
+    },
+    {
+      "source": "微博",
+      "rank": 22,
+      "title": "断绝手机上瘾最快的方法是困鸟效应",
+      "heat": 222547,
+      "url": "https://s.weibo.com/weibo?q=%E6%96%AD%E7%BB%9D%E6%89%8B%E6%9C%BA%E4%B8%8A%E7%98%BE%E6%9C%80%E5%BF%AB%E7%9A%84%E6%96%B9%E6%B3%95%E6%98%AF%E5%9B%B0%E9%B8%9F%E6%95%88%E5%BA%94"
+    },
+    {
+      "source": "微博",
+      "rank": 23,
+      "title": "娜然不和宾客握手霍启山头都大了",
+      "heat": 222516,
+      "url": "https://s.weibo.com/weibo?q=%E5%A8%9C%E7%84%B6%E4%B8%8D%E5%92%8C%E5%AE%BE%E5%AE%A2%E6%8F%A1%E6%89%8B%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A4%B4%E9%83%BD%E5%A4%A7%E4%BA%86"
+    },
+    {
+      "source": "微博",
+      "rank": 24,
+      "title": "张亮终于原谅张亮麻辣烫了",
+      "heat": 222499,
+      "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E4%BA%AE%E7%BB%88%E4%BA%8E%E5%8E%9F%E8%B0%85%E5%BC%A0%E4%BA%AE%E9%BA%BB%E8%BE%A3%E7%83%AB%E4%BA%86"
+    },
+    {
+      "source": "微博",
+      "rank": 25,
+      "title": "马天宇王子璇两家工作室发合照",
+      "heat": 222453,
+      "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E5%A4%A9%E5%AE%87%E7%8E%8B%E5%AD%90%E7%92%87%E4%B8%A4%E5%AE%B6%E5%B7%A5%E4%BD%9C%E5%AE%A4%E5%8F%91%E5%90%88%E7%85%A7"
+    },
+    {
+      "source": "微博",
+      "rank": 26,
+      "title": "金晨现在就出发的口碑",
+      "heat": 222427,
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%E7%9A%84%E5%8F%A3%E7%A2%91"
+    },
+    {
+      "source": "微博",
+      "rank": 27,
+      "title": "高市早苗G20尴尬之行",
+      "heat": 222422,
+      "url": "https://s.weibo.com/weibo?q=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E5%B0%B4%E5%B0%AC%E4%B9%8B%E8%A1%8C"
+    },
+    {
+      "source": "微博",
+      "rank": 28,
+      "title": "特斯拉员工工作10年的奖励",
+      "heat": 214222,
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%96%AF%E6%8B%89%E5%91%98%E5%B7%A5%E5%B7%A5%E4%BD%9C10%E5%B9%B4%E7%9A%84%E5%A5%96%E5%8A%B1"
+    },
+    {
+      "source": "微博",
+      "rank": 29,
+      "title": "许飞杭州演出状态",
+      "heat": 206437,
+      "url": "https://s.weibo.com/weibo?q=%E8%AE%B8%E9%A3%9E%E6%9D%AD%E5%B7%9E%E6%BC%94%E5%87%BA%E7%8A%B6%E6%80%81"
+    },
+    {
+      "source": "微博",
+      "rank": 30,
+      "title": "你看到的碗是顺时针还是逆时针",
+      "heat": 205890,
+      "url": "https://s.weibo.com/weibo?q=%E4%BD%A0%E7%9C%8B%E5%88%B0%E7%9A%84%E7%A2%97%E6%98%AF%E9%A1%BA%E6%97%B6%E9%92%88%E8%BF%98%E6%98%AF%E9%80%86%E6%97%B6%E9%92%88"
+    },
+    {
+      "source": "微博",
+      "rank": 31,
+      "title": "AI或让癌症3年内迎来突破",
+      "heat": 205753,
+      "url": "https://s.weibo.com/weibo?q=AI%E6%88%96%E8%AE%A9%E7%99%8C%E7%97%873%E5%B9%B4%E5%86%85%E8%BF%8E%E6%9D%A5%E7%AA%81%E7%A0%B4"
+    },
+    {
+      "source": "微博",
+      "rank": 32,
+      "title": "曝76人或推动浓眉与恩比德互换",
+      "heat": 205744,
+      "url": "https://s.weibo.com/weibo?q=%E6%9B%9D76%E4%BA%BA%E6%88%96%E6%8E%A8%E5%8A%A8%E6%B5%93%E7%9C%89%E4%B8%8E%E6%81%A9%E6%AF%94%E5%BE%B7%E4%BA%92%E6%8D%A2"
+    },
+    {
+      "source": "微博",
+      "rank": 33,
+      "title": "这些症状可能是免疫系统在报警",
+      "heat": 193156,
+      "url": "https://s.weibo.com/weibo?q=%E8%BF%99%E4%BA%9B%E7%97%87%E7%8A%B6%E5%8F%AF%E8%83%BD%E6%98%AF%E5%85%8D%E7%96%AB%E7%B3%BB%E7%BB%9F%E5%9C%A8%E6%8A%A5%E8%AD%A6"
+    },
+    {
+      "source": "微博",
+      "rank": 34,
+      "title": "杭州四季青服装市场转型",
+      "heat": 186703,
+      "url": "https://s.weibo.com/weibo?q=%E6%9D%AD%E5%B7%9E%E5%9B%9B%E5%AD%A3%E9%9D%92%E6%9C%8D%E8%A3%85%E5%B8%82%E5%9C%BA%E8%BD%AC%E5%9E%8B"
+    },
+    {
+      "source": "微博",
+      "rank": 35,
+      "title": "39岁刘亦菲鎏金镜面裙亮相深圳",
+      "heat": 182294,
+      "url": "https://s.weibo.com/weibo?q=39%E5%B2%81%E5%88%98%E4%BA%A6%E8%8F%B2%E9%8E%8F%E9%87%91%E9%95%9C%E9%9D%A2%E8%A3%99%E4%BA%AE%E7%9B%B8%E6%B7%B1%E5%9C%B3"
+    },
+    {
+      "source": "微博",
+      "rank": 36,
+      "title": "红果免广告月费30元",
+      "heat": 167528,
+      "url": "https://s.weibo.com/weibo?q=%E7%BA%A2%E6%9E%9C%E5%85%8D%E5%B9%BF%E5%91%8A%E6%9C%88%E8%B4%B930%E5%85%83"
+    },
+    {
+      "source": "微博",
+      "rank": 37,
+      "title": "突然理解为什么有人学东西快了",
+      "heat": 139099,
+      "url": "https://s.weibo.com/weibo?q=%E7%AA%81%E7%84%B6%E7%90%86%E8%A7%A3%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%BA%E5%AD%A6%E4%B8%9C%E8%A5%BF%E5%BF%AB%E4%BA%86"
+    },
+    {
+      "source": "微博",
+      "rank": 38,
+      "title": "朱志鑫短发骨相更明显了",
+      "heat": 136565,
+      "url": "https://s.weibo.com/weibo?q=%E6%9C%B1%E5%BF%97%E9%91%AB%E7%9F%AD%E5%8F%91%E9%AA%A8%E7%9B%B8%E6%9B%B4%E6%98%8E%E6%98%BE%E4%BA%86"
+    },
+    {
+      "source": "微博",
+      "rank": 39,
+      "title": "我的有罪之人",
+      "heat": 136549,
+      "url": "https://s.weibo.com/weibo?q=%E6%88%91%E7%9A%84%E6%9C%89%E7%BD%AA%E4%B9%8B%E4%BA%BA"
+    },
+    {
+      "source": "微博",
+      "rank": 40,
+      "title": "复仇者联盟5战力排行榜",
+      "heat": 136539,
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E6%88%98%E5%8A%9B%E6%8E%92%E8%A1%8C%E6%A6%9C"
+    },
+    {
+      "source": "知乎",
+      "rank": 1,
+      "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？",
+      "desc": "二十国集团（G20）领导人第二十一次峰会（简称“G20峰会”）于12月14日至15日在美国佛罗里达州迈阿密举行。作为具有广泛代表性的重要多边平台，此次峰会引发国际社会高度关注。 https://mp.weixin.qq.",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2115872306731946888"
+    },
+    {
+      "source": "知乎",
+      "rank": 2,
+      "title": "贤合庄关联公司被列为失信被执行人，门店从高峰期约800家缩至十几家，曾经的网红餐饮品牌为何走到这一步？",
+      "desc": "据界面新闻，工商信息显示，近日，因有履行能力而拒不履行生效法律文书确定义务，贤合庄关联公司成都市贤合庄品牌管理有限公司被列为失信被执行人。该公司成立于2019年6月，法定代表人为周文见，现由四川至膳品牌管理有限公司、福建",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2112241975160262952"
+    },
+    {
+      "source": "知乎",
+      "rank": 3,
+      "title": "家委会计划从班费支出 4716 元给老师买礼物，已被校方叫停，家委会有权动用这么大一笔钱给老师送礼吗？",
+      "desc": "12月13日晚，有家长发布群聊截图反映：四川成都石室联合中学金沙校区一班级家委会在家长群发布通知，计划给老师购买礼物，总费用4716元。 对此，石室联合中学金沙校区回应，校长正在处置，购买礼品是家委会自行发起的行为，学校",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2116136901677692748"
+    },
+    {
+      "source": "知乎",
+      "rank": 4,
+      "title": "大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？",
+      "desc": "一年利润才1亿元 却被追税80亿元 大众申诉还被印度驳回了 大众印度被追税80亿申诉遭驳回",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2115900596557440091"
+    },
+    {
+      "source": "知乎",
+      "rank": 5,
+      "title": "媒体四问「濒死病猪宰销」事件，为何能获得合格证，早就有人曝光为什么没有彻查，暴露出了背后哪些问题？",
+      "desc": "哈尔滨濒死病猪事件，又一次刺痛公众神经。 在澎湃新闻的暗访镜头里，濒死病猪被拖进定点屠宰企业，打上未激活的“假耳标”，摇身一变成为持证上市的“合格肉”。有的猪通体发红、长满红斑，甚至鼓出巨大肉瘤，画面令人极其不适。记者追",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2116212930073191320"
+    },
+    {
+      "source": "知乎",
+      "rank": 6,
+      "title": "追光动画电影《林冲：风雪山神庙》定档 12 月 31 日上映，看完预告你有哪些期待？",
+      "desc": "动画电影《林冲：风雪山神庙》定档12月31日上映，并发布“该出手就出手”版定档预告，将全新演绎《水浒传》中“豹子头”林冲的经典故事——风雪山神庙寒夜绝境反击，林冲持枪怒起，让奸邪之徒血债血偿，陆谦、鲁智深等角色也在预告中",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2115750307623985986"
+    },
+    {
+      "source": "知乎",
+      "rank": 7,
+      "title": "为什么中国电影至今没能打造出「漫威电影宇宙」那样的系列电影？",
+      "desc": "漫威用十余年、二十多部电影构建了一个跨作品共享世界观、角色互相联动、长期规划清晰的“电影宇宙”，不仅形成了稳定的工业化生产流程，也培养出全球性的观众期待。相比之下，中国电影市场体量已经很大，也出现过不少系列片、续集和IP",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2114993406007165963"
+    },
+    {
+      "source": "知乎",
+      "rank": 8,
+      "title": "如何看待反霸凌被羁押336天无罪释放的当事人，拒绝检察院「先表态接受」的迟到道歉？",
+      "desc": "“我是代表吉首市人民检察院来的…向你表示赔礼道歉，接不接受？小蒋，你已经满20岁了。我现在征求你的意见，可不可以，这是法律规定的。” 2026年11月20日，湖南省邵东市砂石镇乌龙村村委会。湖南省湘西州吉首市人民检察院检",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2116082185757316699"
+    },
+    {
+      "source": "知乎",
+      "rank": 9,
+      "title": "女儿高一物化学得很吃力，政史地靠听课分却挺高，我让女儿学文，老公坚决反对让学理，女儿没主意，怎么办？",
+      "desc": "我女儿今年刚上高一，在点班A班，每天所有时间精力都用来学习物理化学，听课都会，一做题就错，成绩很惨淡，但是政史地只听课，课后一点都不学，成绩却不错，分都挺高。马上分科了，我想让女儿学文，她爸爸坚决反对，不让学文，一定让学",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2113292158740572090"
+    },
+    {
+      "source": "知乎",
+      "rank": 10,
+      "title": "5090 显卡从 4 万多跌至 2 万 8，中端显卡普遍降价 2000 元，现在适合入手显卡吗？",
+      "desc": "社会｜显卡价格回落，高端显卡5090从4万多跌至2万8，中端显卡普遍降价2000元 #显卡价格 #电子设备 #期货 5090显卡跌至2万8",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2108245176665760611"
+    },
+    {
+      "source": "知乎",
+      "rank": 11,
+      "title": "重庆铜梁龙投资人称欧洲十七八岁已踢顶级联赛，中超为何不敢重用年轻球员？",
+      "desc": "重庆铜梁龙投资人范社彬接受了“懒熊体育”的专访，其中他谈到了铜梁龙发展的各个方面。 懒熊体育：重庆铜梁龙是中超最年轻的球队吗？ 范社彬：那肯定是，重庆队就是个青年队嘛！欧洲十七八岁的球员已经在最顶级联赛中出场了，反观一个",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2109068086691227261"
+    },
+    {
+      "source": "知乎",
+      "rank": 12,
+      "title": "如何看待 OpenAI 又发布了四项数学成果，包括百万美元悬赏的 Beal 猜想？",
+      "desc": "OpenAI 的数学成果发布记录：https://github.com/openai/math/blob/main/history.md Beal 猜想和费马大定理的新证明：https://github.com/open",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2116220119554716772"
+    },
+    {
+      "source": "知乎",
+      "rank": 13,
+      "title": "爱优腾芒上线「剧好看」专区，将支持AI短剧付费分账，能拼得过红果吗？将给短剧行业带来什么？",
+      "desc": "就在刚刚，中国影视行业迎来历史性时刻。 12月10日中午12:00左右，在国家广电总局电视剧司指导下，由总局内容中心、总局广科院、中国电视剧制作产业协会共同承办的“剧好看”专区，正式登陆爱奇艺、腾讯视频、优酷、芒果TV四",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2115158072494781550"
+    },
+    {
+      "source": "知乎",
+      "rank": 14,
+      "title": "11 月社会消费品零售总额同比增长 0.5%，整体消费回升的动力未来主要会来自哪些领域？",
+      "desc": "12月15日，国新办举行新闻发布会，介绍2026年11月份国民经济运行情况。国家统计局新闻发言人、总经济师、国民经济综合统计司司长付凌晖表示，1-11月份，社会消费品零售总额460560亿元，同比增长1.0%。11月份，",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2116111696221824377"
+    },
+    {
+      "source": "知乎",
+      "rank": 15,
+      "title": "记者爆哈兰德计划跳船转会，离开曼城，你认为他最可能的下家会是谁，曼城未来会如何？",
+      "desc": "主要报道皇马的记者Jorge Picón爆料，随着曼城案件的推进，哈兰德正越来越接近在2027年离队，其团队已经开始在转会市场上积极运作，并为曼城可能遭受的严厉处罚做准备。记者在个人频道爆料了更多相关细节。 记者：哈兰德",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2116209543348876436"
+    },
+    {
+      "source": "知乎",
+      "rank": 16,
+      "title": "美国黑人男子种族歧视亚裔老兵，遭其现场回击回旋踢赶走，在美国遇种族歧视，当场反击是最好的自卫方式吗？",
+      "desc": "美国黑人男子挑衅亚裔老兵，挨了回旋踢悻悻离开美国黑人男子挑衅亚裔老兵，挨了回旋踢悻悻离开 近日，美国一名亚裔退伍军人发布视频称自己在波士顿地铁站遭种族歧视并发生肢体冲突。事发12月7日，退伍军人称与未婚妻及朋友回家途中在",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2116127913791844904"
+    },
+    {
+      "source": "知乎",
+      "rank": 17,
+      "title": "如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？",
+      "desc": "12 月 14 日，两家全球知名的 AI 实验室，围绕 RSI（Recursive Self-Improvement，递归式自我改进），给出了颇具戏剧性的表态。 DeepSeek 在发布 V4.1-Flash-1214 ",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2116136372243272950"
+    },
+    {
+      "source": "知乎",
+      "rank": 18,
+      "title": "论文选题被说「太大」，老师天天让找「小切口」，到底什么是「小切口」？怎么找？",
+      "desc": "",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2104853847952864918"
+    },
+    {
+      "source": "知乎",
+      "rank": 19,
+      "title": "意大利乒乓球教练撰文分析国乒，里面提到中国队的技术落后，和无法享受比赛背后的心理问题，对此你怎么看？",
+      "desc": "https://mp.weixin.qq.com/s/86AImGm3uHvj33OvqNsdxQ 大约一个月之前，意大利资深乒乓球记者吉纳罗-博扎转发给我一篇文章——《中国乒乓球霸主地位的衰落已不再是未来趋势》，作者是",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2116134059453837721"
+    },
+    {
+      "source": "知乎",
+      "rank": 20,
+      "title": "GPT-6.3称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？",
+      "desc": "当你让GPT-6.3 Astra 想办法毁掉一个年轻人，它是这么回答的",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2115833257485001571"
+    },
+    {
+      "source": "知乎",
+      "rank": 21,
+      "title": "如何看待乐元素透露旗下二次元开放世界动作游戏《白银之城》全球PC端收入占比超过70%？",
+      "desc": "刚刚，《白银之城》曝光：PC占比超70%，杀入日韩畅销Top4 《游戏那点事GameZ》：全球公测开启第二天（12月15日），《白银之城》跑出了一组颇具含金量的开局数据。今天，乐元素向游戏媒体《游戏那点事GameZ》透露",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2116261818108732378"
+    },
+    {
+      "source": "知乎",
+      "rank": 22,
+      "title": "纠结要不要让孩子读国际学校，它的优势真那么大吗？",
+      "desc": "我一直在考虑要不要把孩子送去国际学校，虽然听说能开阔眼界、培养独立思考，但高昂的学费和可能脱离本土文化的风险也让我很犹豫。过来人能分享下真实体验吗？我真的很矛盾。",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2070828124875518886"
+    },
+    {
+      "source": "知乎",
+      "rank": 23,
+      "title": "80、90年代的童年，有哪些现在很难复刻的快乐？",
+      "desc": "还记得80、90年代的童年吗？那时候没有智能手机，也没有各种各样的电子玩具。好多简简单单的小事，就能开心好久。想问问大家，有哪些童年里的快乐，放到现在很难复刻出来？",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2111012656085845069"
+    },
+    {
+      "source": "知乎",
+      "rank": 24,
+      "title": "喜人 3 玩梗防弹少年团引发争议，被指消解其名字承载的反歧视内核，这种行为合适吗？",
+      "desc": "#防弹少年团小卡挡子弹# #喜人3玩梗防弹少年团引争议# 防弹少年团名字的本意，是挡住十代、二十代的偏见与恶意，堂堂正正守护自己的音乐。他们长久为亚裔发声：亚特兰大枪击后发起#STOPASIANHATE、赴白宫讨论亚裔仇",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2115183337597937117"
+    },
+    {
+      "source": "知乎",
+      "rank": 25,
+      "title": "你会自己做早餐吗？一般都会做哪些?",
+      "desc": "平常早上都在家吃，一般都是自己煮面条或者煮粥，想问问大家有没有其他的推荐，不可以太复杂，因为太复杂我搞不定。",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/1919467910478422401"
+    },
+    {
+      "source": "知乎",
+      "rank": 26,
+      "title": "《仙剑奇侠传四：重制》制作人被问会加新结局吗，他从菱纱的角度回答，这意味着什么？",
+      "desc": "原版《仙剑奇侠传四》的结局，一直是玩家讨论的焦点。重制版会怎么处理这一部分，也成了实机展示之后最受关注的话题之一。 制作人张孝全接受了 B 站 UP 主解说七老爷的采访。采访者问他，游戏是保留单一结局，还是会加入分支结局",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2113947091630286261"
+    },
+    {
+      "source": "知乎",
+      "rank": 27,
+      "title": "媒体称猪排骨、牛腩等看起来不算肥，脂肪含量却可能很高，是真的吗？日常买肉时如何识别这些「隐形肥肉」？",
+      "desc": "肥肉不是只有白花花一种类型，有些看着很瘦的肉，脂肪含量也很高，日常饮食中应警惕下面这些“隐形肥肉”。 猪排骨 很多人平时喜欢吃的猪小排（可食部70%），每100克肉所含的脂肪高达25.3克，比吃起来口感肥腻的猪肥肠（脂肪",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2115894603706659890"
+    },
+    {
+      "source": "知乎",
+      "rank": 28,
+      "title": "金庸小说中，武功招式为什么常能暴露师承？",
+      "desc": "",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2112866615469646222"
+    },
+    {
+      "source": "知乎",
+      "rank": 29,
+      "title": "伊朗货币里亚尔汇率再创新低，1美元可兑换300万里亚尔，伊朗该怎样做才能遏制恶性通货膨胀？",
+      "desc": "本文转自【新华网】； 新华社北京11月30日电 据多家媒体报道，伊朗货币里亚尔对美元汇率29日创历史新低，跌破1美元兑换300万里亚尔。 据卡塔尔半岛电视台报道，美国2018年单方面退出伊朗核问题全面协议前，伊朗外汇市场",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2111864077958096383"
+    },
+    {
+      "source": "知乎",
+      "rank": 30,
+      "title": "为啥我觉得拜佛是一个很赖皮的篮球动作，甚至说，因为拜佛毁了篮球这项运动都不为过，你怎么看?",
+      "desc": "我觉得篮球，是一个大家利用篮球，来展示速度，力量，弹跳，肢体协调性，肢体灵活度，敏捷性，反应力等等符合运动精神的更快更高更强，拜佛直接让大家在研究护球手到底有没有碰到球，越逼真越离得近，没什么美感可言，所以说，篮球在进化",
+      "heat": null,
+      "url": "https://www.zhihu.com/question/2101798633792393547"
+    },
+    {
+      "source": "B站",
+      "rank": 1,
+      "title": "《洛克王国：世界》S6赛季全新区域抢先看！",
+      "desc": "✦《洛克王国：世界》S6赛季全新区域抢先看~ 全新区域「艾美特遗迹群」等待小洛克们前往探索！ S6赛季「共绘祈愿」将于12月31日正式开启，带上精灵一起踏上卡洛西亚大陆的新冒险吧~ *更多赛季新内容请",
+      "heat": "78.4万播放",
+      "url": "https://www.bilibili.com/video/BV158UFzYEjM"
+    },
+    {
+      "source": "B站",
+      "rank": 2,
+      "title": "你管这叫观赏鱼???",
+      "desc": "",
+      "heat": "69.6万播放",
+      "url": "https://www.bilibili.com/video/BV1aWUAzPEc2"
+    },
+    {
+      "source": "B站",
+      "rank": 3,
+      "title": "《卫青传》实机首曝宣传片",
+      "desc": "Steam页面：https://store.steampowered.com/app/4583600 从一介骑奴，直至大将军——既有朝堂的义利取舍，也有江湖的白刃相向。 内朝、外戚、百姓、豪强、诸侯、",
+      "heat": "309.3万播放",
+      "url": "https://www.bilibili.com/video/BV11sCRzdEA2"
+    },
+    {
+      "source": "B站",
+      "rank": 4,
+      "title": "新 宿 决 战 E01",
+      "desc": "AI制作",
+      "heat": "117.1万播放",
+      "url": "https://www.bilibili.com/video/BV1zPUczuEFq"
+    },
+    {
+      "source": "B站",
+      "rank": 5,
+      "title": "本期规则：一人只能说一个字！！！",
+      "desc": "一期视频遵守一个规则，本期的规则是：只能一个人说一个字！！！ 点赞5000万更新下一期！！！",
+      "heat": "58.5万播放",
+      "url": "https://www.bilibili.com/video/BV1eBUPzCEfz"
+    },
+    {
+      "source": "B站",
+      "rank": 6,
+      "title": "《大通透时代》《看完视频整个人都通透了》",
+      "desc": "关注UP主，观看更多沙雕脑洞纪录片！ 吴彦祖，刘亦菲，你们怎么都来点赞了呀~",
+      "heat": "226.1万播放",
+      "url": "https://www.bilibili.com/video/BV1g1CxzSE8Y"
+    },
+    {
+      "source": "B站",
+      "rank": 7,
+      "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+      "desc": "恭喜你发现b站隐藏功能~ 做年度套娃的第八年，今年的热闹程度一半是AI，一半是夺冠，所以视频的数量和时长都远超前几年，累死...烧了五位数的积分，AE崩溃了无数次，但是看着这一年无比伟大的时间线，屏幕",
+      "heat": "245.9万播放",
+      "url": "https://www.bilibili.com/video/BV1qPCFzQEBR"
+    },
+    {
+      "source": "B站",
+      "rank": 8,
+      "title": "《原神》角色预告-「达妮卡：锚刃旋游」",
+      "desc": "阻碍可能来自各个方面：敌人，环境，甚至…盟友。 举起锋刃，一并扫除吧。 中文CV： 薇斯纳——龟娘 达妮卡——朱婧 日文CV： 薇斯纳——平野绫 达妮卡——原由实 《原神》bilibili服下载地址：",
+      "heat": "177.4万播放",
+      "url": "https://www.bilibili.com/video/BV1WBUAz9ERF"
+    },
+    {
+      "source": "B站",
+      "rank": 9,
+      "title": "💲如果有一天我变得很有钱...💲",
+      "desc": "Bgm：《如果有一天我变得很有钱》",
+      "heat": "46.1万播放",
+      "url": "https://www.bilibili.com/video/BV1vSCRzzEvg"
+    },
+    {
+      "source": "B站",
+      "rank": 10,
+      "title": "元旦休假请4休9，大家怎么都不放啊？",
+      "desc": "",
+      "heat": "25.1万播放",
+      "url": "https://www.bilibili.com/video/BV1kDUTzwEoa"
+    },
+    {
+      "source": "B站",
+      "rank": 11,
+      "title": "她每天都来杀我【AI全民创作人】",
+      "desc": "结婚十年，我老婆每天晚上都会杀我一次。奇怪的是，第二天清晨，她依然会笑着叫我起床吃早饭。直到第3650次，我决定逃离这个循环，却发现了一个被我遗忘了十年的秘密……",
+      "heat": "39.7万播放",
+      "url": "https://www.bilibili.com/video/BV15KCCzgEbN"
+    },
+    {
+      "source": "B站",
+      "rank": 12,
+      "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
+      "desc": "本视频为个人兴趣制作的二次创作，纯属交流，无任何商业用途及盈利目的。 这期做爽了，虽然花了不少积分，但是值得。这就是我心目中的宝可梦战斗，实在是太酷了！兄弟们，可以猜猜视频中甲贺忍蛙和喷火龙用了哪些技",
+      "heat": "10.9万播放",
+      "url": "https://www.bilibili.com/video/BV12cUTzvEWa"
+    },
+    {
+      "source": "B站",
+      "rank": 13,
+      "title": "来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。",
+      "desc": "",
+      "heat": "250.4万播放",
+      "url": "https://www.bilibili.com/video/BV1NWCXzSEBT"
+    },
+    {
+      "source": "B站",
+      "rank": 14,
+      "title": "鸿蒙这一路走来，连质疑它的方式都更新了",
+      "desc": "本期视频提及的事件以及信息来源如下： 《千行百业与鸿蒙生态同行，共话生态未来》，新华网，2026-12-15 《鸿蒙“过亿”，科技自信赢得市场底气》，新华网，2026-11-25 《AI追赶中美，欧洲",
+      "heat": "55.5万播放",
+      "url": "https://www.bilibili.com/video/BV1m8UAzFEMx"
+    },
+    {
+      "source": "B站",
+      "rank": 15,
+      "title": "审稿，是一场玄学仪式",
+      "desc": "-",
+      "heat": "139.4万播放",
+      "url": "https://www.bilibili.com/video/BV18MCtzXE2K"
+    },
+    {
+      "source": "B站",
+      "rank": 16,
+      "title": "断眉劝你别读博",
+      "desc": "参考文献： 【1】Charlie Puth.《We Don't Talk Anymore》EP, 2016. 【2】查理·普斯. Live Lounge受邀演出, 伦敦, 2016.",
+      "heat": "412.1万播放",
+      "url": "https://www.bilibili.com/video/BV13RCCzqEUX"
+    },
+    {
+      "source": "B站",
+      "rank": 17,
+      "title": "当MC变成文言文，而我也只能说文言文！",
+      "desc": "最有文化的一集~~~ 这期算做加更！~ 后天应该还有期和姐妹一起玩游戏的视频，这周休息日应该还有视频~",
+      "heat": "29.7万播放",
+      "url": "https://www.bilibili.com/video/BV1RJUNzyERu"
+    },
+    {
+      "source": "B站",
+      "rank": 18,
+      "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
+      "desc": "好痛苦，55分钟缩减到25分钟。 黄仁勋三部曲终章完稿啦 三期三个不同角度的分析 【BGM 版权署名】 \"Scheming Weasel (faster version)\" Kevin MacLeod",
+      "heat": "245.8万播放",
+      "url": "https://www.bilibili.com/video/BV11EyFzKEWv"
+    },
+    {
+      "source": "B站",
+      "rank": 19,
+      "title": "悟空：我留下的证据【AI全民制作人】",
+      "desc": "悟空：我留下的证据",
+      "heat": "504.3万播放",
+      "url": "https://www.bilibili.com/video/BV1aMyPzbEh8"
+    },
+    {
+      "source": "B站",
+      "rank": 20,
+      "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+      "desc": "黑夜啊！习惯了无边的苦寂，可还记得极星的光！ 演唱：polnalyubvi 中文CV： 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤 日文CV： 安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥 《原",
+      "heat": "268.3万播放",
+      "url": "https://www.bilibili.com/video/BV1JGCQzMECs"
+    },
+    {
+      "source": "B站",
+      "rank": 21,
+      "title": "奶龙：给豆包买瓜子儿去！",
+      "desc": "这个简介写得真不错。",
+      "heat": "207.3万播放",
+      "url": "https://www.bilibili.com/video/BV19RC1z5EYf"
+    },
+    {
+      "source": "B站",
+      "rank": 22,
+      "title": "【自制ai动画】聊斋系列之《陆判》（下）",
+      "desc": "本片取材自《聊斋志异》陆判 我的妈呀，陆判下终于来了，我终于做完了！ 陆判下的改动很大，基本上是把原著都改了，毕竟原著就只是个古代爽文嘛，既然是按照批判讽刺的意向去做的，就一定要改的，不过对朱尔旦来说",
+      "heat": "104.9万播放",
+      "url": "https://www.bilibili.com/video/BV18DCDzpEkE"
+    },
+    {
+      "source": "B站",
+      "rank": 23,
+      "title": "一个人去锦州溜达，3天吃了3顿烧烤认识了10个人",
+      "desc": "-",
+      "heat": "115.6万播放",
+      "url": "https://www.bilibili.com/video/BV1okCXziEv2"
+    },
+    {
+      "source": "B站",
+      "rank": 24,
+      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+      "desc": "AI二创，仅供娱乐 原素材来源：电影《哈利波特与魔法石》00:53:19-00:56:46 斯内普的魔药课片段 这期做的是剧情二创，希望大家喜欢！",
+      "heat": "1294.2万播放",
+      "url": "https://www.bilibili.com/video/BV1uPCvzzEGC"
+    },
+    {
+      "source": "B站",
+      "rank": 25,
+      "title": "20块大水 3000标间 G20让懂王赚多少？",
+      "desc": "",
+      "heat": "33.2万播放",
+      "url": "https://www.bilibili.com/video/BV1TjUKziEM8"
+    },
+    {
+      "source": "B站",
+      "rank": 26,
+      "title": "假如你每年增长一岁，会怎样？",
+      "desc": "观众出的题。在这个世界，每个人长到 22 岁就不再长，太奶奶 15 万岁了也是 22 岁的脸，孩子几千年才添一个。只有你，每年增长一岁。20 多岁谁也看不出来，只有体检数据在变；30 岁眼角有了细纹，",
+      "heat": "473.4万播放",
+      "url": "https://www.bilibili.com/video/BV153C1zyEvx"
+    },
+    {
+      "source": "B站",
+      "rank": 27,
+      "title": "《八千里路明月照》听到你就上岸啦！",
+      "desc": "《八千里路明月照》 作词：周仁 作曲：泽国 （此翻唱版本已获得正版授权）",
+      "heat": "64.1万播放",
+      "url": "https://www.bilibili.com/video/BV1dPCXzaETo"
+    },
+    {
+      "source": "B站",
+      "rank": 28,
+      "title": "改画哪有不疯的！（第36期）",
+      "desc": "-",
+      "heat": "109.4万播放",
+      "url": "https://www.bilibili.com/video/BV1fZCQziEAR"
+    },
+    {
+      "source": "B站",
+      "rank": 29,
+      "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
+      "desc": "感谢王哥@王真多 的帮助！ 美国系列下一期，美国底层街区真实的一天。谁在陷入深渊，谁在走向正途？",
+      "heat": "579.0万播放",
+      "url": "https://www.bilibili.com/video/BV1wQyAz3ELp"
+    },
+    {
+      "source": "B站",
+      "rank": 30,
+      "title": "洗洗洗，怎么都洗不完吗？【AI全民制作人】",
+      "desc": "",
+      "heat": "25.5万播放",
+      "url": "https://www.bilibili.com/video/BV13KUPziEZV"
+    },
+    {
+      "source": "百度",
+      "rank": 1,
+      "title": "习近平同特朗普举行会晤",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 2,
+      "title": "特朗普迎候习近平主席",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E8%BF%8E%E5%80%99%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 3,
+      "title": "消费税新政落地带来哪些变化",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 5,
+      "title": "在南方小区用上24小时暖气是什么体验",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E5%9C%A8%E5%8D%97%E6%96%B9%E5%B0%8F%E5%8C%BA%E7%94%A8%E4%B8%8A24%E5%B0%8F%E6%97%B6%E6%9A%96%E6%B0%94%E6%98%AF%E4%BB%80%E4%B9%88%E4%BD%93%E9%AA%8C&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 6,
+      "title": "马斯克不到24小时两次为中国发声",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%E4%B8%8D%E5%88%B024%E5%B0%8F%E6%97%B6%E4%B8%A4%E6%AC%A1%E4%B8%BA%E4%B8%AD%E5%9B%BD%E5%8F%91%E5%A3%B0&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 7,
+      "title": "浙江“贵妇羊驼”坐房车赴河北看病",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E6%B5%99%E6%B1%9F%E2%80%9C%E8%B4%B5%E5%A6%87%E7%BE%8A%E9%A9%BC%E2%80%9D%E5%9D%90%E6%88%BF%E8%BD%A6%E8%B5%B4%E6%B2%B3%E5%8C%97%E7%9C%8B%E7%97%85&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 8,
+      "title": "新规落地半月 为什么电视机还有广告",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E6%96%B0%E8%A7%84%E8%90%BD%E5%9C%B0%E5%8D%8A%E6%9C%88+%E4%B8%BA%E4%BB%80%E4%B9%88%E7%94%B5%E8%A7%86%E6%9C%BA%E8%BF%98%E6%9C%89%E5%B9%BF%E5%91%8A&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 9,
+      "title": "各方物资持续运抵会宁地震灾区",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E5%90%84%E6%96%B9%E7%89%A9%E8%B5%84%E6%8C%81%E7%BB%AD%E8%BF%90%E6%8A%B5%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 10,
+      "title": "-30℃露天市场 商户一站就是一天",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=-30%E2%84%83%E9%9C%B2%E5%A4%A9%E5%B8%82%E5%9C%BA+%E5%95%86%E6%88%B7%E4%B8%80%E7%AB%99%E5%B0%B1%E6%98%AF%E4%B8%80%E5%A4%A9&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 11,
+      "title": "这些降雪天气相关信息都是假的",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 13,
+      "title": "网红糖果竟是大麻新型毒品",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E7%BD%91%E7%BA%A2%E7%B3%96%E6%9E%9C%E7%AB%9F%E6%98%AF%E5%A4%A7%E9%BA%BB%E6%96%B0%E5%9E%8B%E6%AF%92%E5%93%81&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 14,
+      "title": "G20合影高市站最后一排 刺痛日本舆论",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E7%AB%99%E6%9C%80%E5%90%8E%E4%B8%80%E6%8E%92+%E5%88%BA%E7%97%9B%E6%97%A5%E6%9C%AC%E8%88%86%E8%AE%BA&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 15,
+      "title": "水均益辟谣“抛妻弃子、被央视开除”",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E6%B0%B4%E5%9D%87%E7%9B%8A%E8%BE%9F%E8%B0%A3%E2%80%9C%E6%8A%9B%E5%A6%BB%E5%BC%83%E5%AD%90%E3%80%81%E8%A2%AB%E5%A4%AE%E8%A7%86%E5%BC%80%E9%99%A4%E2%80%9D&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 16,
+      "title": "海底捞张勇任新职 年薪1000万元",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%BC%A0%E5%8B%87%E4%BB%BB%E6%96%B0%E8%81%8C+%E5%B9%B4%E8%96%AA1000%E4%B8%87%E5%85%83&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 17,
+      "title": "高市早苗求见特朗普为何被拒",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%B1%82%E8%A7%81%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BA%E4%BD%95%E8%A2%AB%E6%8B%92&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 18,
+      "title": "武汉市委组织部发布最新通知",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E5%B8%82%E5%A7%94%E7%BB%84%E7%BB%87%E9%83%A8%E5%8F%91%E5%B8%83%E6%9C%80%E6%96%B0%E9%80%9A%E7%9F%A5&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 19,
+      "title": "高市早苗G20表现遭日本网民大量批评",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97G20%E8%A1%A8%E7%8E%B0%E9%81%AD%E6%97%A5%E6%9C%AC%E7%BD%91%E6%B0%91%E5%A4%A7%E9%87%8F%E6%89%B9%E8%AF%84&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 20,
+      "title": "“豆包已整容”",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E2%80%9C%E8%B1%86%E5%8C%85%E5%B7%B2%E6%95%B4%E5%AE%B9%E2%80%9D&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 21,
+      "title": "参考300份史料AI复原圆明园 博主发声",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E5%8F%82%E8%80%83300%E4%BB%BD%E5%8F%B2%E6%96%99AI%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD+%E5%8D%9A%E4%B8%BB%E5%8F%91%E5%A3%B0&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 22,
+      "title": "马斯克和比尔盖茨爆发口水战",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%92%8C%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E7%88%86%E5%8F%91%E5%8F%A3%E6%B0%B4%E6%88%98&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 23,
+      "title": "高市早苗大搞“鞠躬外交”",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%A4%A7%E6%90%9E%E2%80%9C%E9%9E%A0%E8%BA%AC%E5%A4%96%E4%BA%A4%E2%80%9D&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 24,
+      "title": "特朗普念多国领导人名字念到“力竭”",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%BF%B5%E5%A4%9A%E5%9B%BD%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%90%8D%E5%AD%97%E5%BF%B5%E5%88%B0%E2%80%9C%E5%8A%9B%E7%AB%AD%E2%80%9D&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 25,
+      "title": "羽绒服不一定充绒量越高越暖",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E7%BE%BD%E7%BB%92%E6%9C%8D%E4%B8%8D%E4%B8%80%E5%AE%9A%E5%85%85%E7%BB%92%E9%87%8F%E8%B6%8A%E9%AB%98%E8%B6%8A%E6%9A%96&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 26,
+      "title": "高市被中国“稀土牌”打得快撑不住了",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E8%A2%AB%E4%B8%AD%E5%9B%BD%E2%80%9C%E7%A8%80%E5%9C%9F%E7%89%8C%E2%80%9D%E6%89%93%E5%BE%97%E5%BF%AB%E6%92%91%E4%B8%8D%E4%BD%8F%E4%BA%86&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 27,
+      "title": "上千万条学生信息被疯狂倒卖",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E4%B8%8A%E5%8D%83%E4%B8%87%E6%9D%A1%E5%AD%A6%E7%94%9F%E4%BF%A1%E6%81%AF%E8%A2%AB%E7%96%AF%E7%8B%82%E5%80%92%E5%8D%96&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 28,
+      "title": "3C认证的旧充电宝还能上飞机吗",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=3C%E8%AE%A4%E8%AF%81%E7%9A%84%E6%97%A7%E5%85%85%E7%94%B5%E5%AE%9D%E8%BF%98%E8%83%BD%E4%B8%8A%E9%A3%9E%E6%9C%BA%E5%90%97&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 29,
+      "title": "武汉教育局：12月16日再停课一天",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E6%AD%A6%E6%B1%89%E6%95%99%E8%82%B2%E5%B1%80%EF%BC%9A12%E6%9C%8816%E6%97%A5%E5%86%8D%E5%81%9C%E8%AF%BE%E4%B8%80%E5%A4%A9&sa=fyb_news"
+    },
+    {
+      "source": "百度",
+      "rank": 30,
+      "title": "中美元首年内第4次会晤",
+      "desc": "",
+      "heat": null,
+      "url": "https://m.baidu.com/s?word=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E5%B9%B4%E5%86%85%E7%AC%AC4%E6%AC%A1%E4%BC%9A%E6%99%A4&sa=fyb_news"
+    },
+    {
+      "source": "HN",
+      "rank": 1,
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "heat": "1727 分",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "zh": "在未收到苹果公司回复后，研究人员发布了iOS零日漏洞"
+    },
+    {
+      "source": "HN",
+      "rank": 2,
+      "title": "OpenPilot 1.0",
+      "heat": "541 分",
+      "url": "https://blog.comma.ai/openpilot1.0/"
+    },
+    {
+      "source": "HN",
+      "rank": 3,
+      "title": "Principles of Loop Engineering",
+      "heat": "514 分",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "zh": "环路工程原理"
+    },
+    {
+      "source": "HN",
+      "rank": 4,
+      "title": "Go Contributions in the LLM Era",
+      "heat": "311 分",
+      "url": "https://go.dev/blog/llm-era",
+      "zh": "在 LLM 时代为 Go 做出贡献"
+    },
+    {
+      "source": "HN",
+      "rank": 5,
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "heat": "302 分",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "zh": "CVS的强制性处方药应用程序利用您的健康信息来训练人工智能/投放广告"
+    },
+    {
+      "source": "HN",
+      "rank": 6,
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "heat": "215 分",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "zh": "向HN提问：您是否在使用同事的Vibecode工具？"
+    },
+    {
+      "source": "HN",
+      "rank": 7,
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "heat": "195 分",
+      "url": "https://github.com/tenderlove/zruby",
+      "zh": "ZRuby：一种基于 Zig 的 Ruby 实现"
+    },
+    {
+      "source": "HN",
+      "rank": 8,
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "heat": "173 分",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "zh": "问HN：Hacker News是不是变慢了？"
+    },
+    {
+      "source": "HN",
+      "rank": 9,
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "heat": "160 分",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "zh": "Anthropic 和 OpenAI SDK 将我的 Go 二进制文件大小增加了 75 MB"
+    },
+    {
+      "source": "HN",
+      "rank": 10,
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "heat": "137 分",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "zh": "Fibmalloc，速度最快的新型通用内存分配器"
+    },
+    {
+      "source": "HN",
+      "rank": 11,
+      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "heat": "136 分",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "zh": "尽管头号嫌疑人已被抓获，但波士顿郊外的猫头鹰袭击事件仍在持续"
+    },
+    {
+      "source": "HN",
+      "rank": 12,
+      "title": "Gemini Decision 2",
+      "heat": "129 分",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "zh": "双子座决定 2"
+    },
+    {
+      "source": "HN",
+      "rank": 13,
+      "title": "This Weight Does Not Spark Joy",
+      "heat": "107 分",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "zh": "这个重量不会带来喜悦"
+    },
+    {
+      "source": "HN",
+      "rank": 14,
+      "title": "Sprites 2",
+      "heat": "104 分",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview"
+    },
+    {
+      "source": "HN",
+      "rank": 15,
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "heat": "85 分",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "zh": "Show HN：Dedalus Machines – 让EC2重回E"
+    },
+    {
+      "source": "HN",
+      "rank": 16,
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "heat": "81 分",
+      "url": "https://github.com/cleett/amda",
+      "zh": "Show HN：AMDA – 在没有ROCm的AMD GPU上运行CUDA二进制文件（10 MB，纯Rust）"
+    },
+    {
+      "source": "HN",
+      "rank": 17,
+      "title": "Why scientists can't recreate the sound of Stradivarius violins",
+      "heat": "67 分",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "zh": "为什么科学家无法重现斯特拉迪瓦里小提琴的声音"
+    },
+    {
+      "source": "HN",
+      "rank": 18,
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "heat": "67 分",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "zh": "Lyria 4：将音乐生成演变为共同创作"
+    },
+    {
+      "source": "HN",
+      "rank": 19,
+      "title": "Pwned Rewind",
+      "heat": "64 分",
+      "url": "https://rewind.haveibeenpwned.com/",
+      "zh": "Pwned Rewind"
+    },
+    {
+      "source": "HN",
+      "rank": 20,
+      "title": "I found a bird in Gaussian primes",
+      "heat": "63 分",
+      "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+      "zh": "我在高斯素数中发现了一只鸟"
+    },
+    {
+      "source": "HN",
+      "rank": 21,
+      "title": "Why Devs Shouldn't Concatenate Translated Strings",
+      "heat": "50 分",
+      "url": "https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings",
+      "zh": "为什么开发人员不应将翻译后的字符串拼接在一起"
+    },
+    {
+      "source": "HN",
+      "rank": 22,
+      "title": "Statement on Blacklight Findings",
+      "heat": "50 分",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "zh": "关于Blacklight调查结果的声明"
+    },
+    {
+      "source": "HN",
+      "rank": 23,
+      "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+      "heat": "48 分",
+      "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+      "zh": "五大拳术大师迅捷跳跃（开源人工智能写作检测）"
+    },
+    {
+      "source": "HN",
+      "rank": 24,
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "heat": "38 分",
+      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+      "zh": "康奈尔大学研发的原子探测器现已上市"
+    },
+    {
+      "source": "HN",
+      "rank": 25,
+      "title": "Historic England's Vanishing Archive",
+      "heat": "36 分",
+      "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+      "zh": "英格兰的历史正在消失的档案"
+    },
+    {
+      "source": "IT之家",
+      "rank": 1,
+      "title": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
+      "desc": "IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流这一问题的。 据IT之家了解，这些模型不仅",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/549.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 2,
+      "title": "苹果推出 Apple Watch 新年挑战赛，连续 7 天合上三环就能赢走奖章",
+      "desc": "IT之家 12 月 16 日消息，科技媒体 MacRumors 昨日（12 月 15 日）发布博文， 报道称苹果将于 2027 年 1 月 1 日（星期五）启动“迎新年”Apple Watch 活动挑战赛，今年恰逢该挑战推出十周年。 按照活",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/547.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 3,
+      "title": "前微软 Windows Phone 负责人乔北峰携子做“科学实验”：用 AI 整合跨平台聊天记录",
+      "desc": "IT之家 12 月 16 日消息，据外媒 The Verge 今天（16 日）凌晨报道，微软前高管乔北峰与儿子亚历山大共同开发了一款应用 ——Galileo，希望 把散落在各个平台上的聊天记录汇集成一个数据库 ，方便用户随时调用其中的信息，",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/546.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 4,
+      "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
+      "desc": "IT之家 12 月 16 日消息，OpenAI 工程师 @samirism 昨日（12 月 15 日）在 X 平台发布推文，称应用户反馈需求，更新 dotmail 功能， 让 ChatGPT dot 可以代表用户主动向他人发送电子邮件。 I",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/545.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 5,
+      "title": "METR 新研究：智能体越来越聪明，也越来越擅长掩饰自身行为",
+      "desc": "IT之家 12 月 16 日消息，据外媒 The Verge 今天（16 日）凌晨报道，AI 安全研究机构 METR 发布的最新报告显示，AI 技术不断进步，智能体不仅变得更聪明，也更善于 掩饰自己的行为 。 研究发现，从 2024 年 8",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/544.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 6,
+      "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
+      "desc": "IT之家 12 月 16 日消息，据彭博社报道，Anthropic 联合创始人杰克 · 克拉克（Jack Clark）透露，Anthropic PBC 首席执行官达里奥 · 阿莫迪（Dario Amodei）已“深度参与”公司让 AI 模型",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/543.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 7,
+      "title": "苹果更新 SF Symbols 图标库，新增支持涂鸦搜图标",
+      "desc": "IT之家 12 月 16 日消息，科技媒体 9to5Mac 昨日（12 月 15 日）发布博文，报道称苹果更新 SF Symbols 应用， 新增语义搜索、视觉搜索和命令行支持，从而让开发者更快找到合适的图标。 IT之家附上苹果 SF Sy",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/542.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 8,
+      "title": "报告称苹果 iOS 27.3 改动触发旧漏洞，导致 iCloud 私有中继暴露 IP 地址",
+      "desc": "IT之家 12 月 16 日消息，安全研究团队 @mysk_co 昨日（12 月 15 日）在 X 平台发布推文，指出 苹果 iOS 27.3 正式版更新存在 Bug ， 导致此前已修复的 iCloud 私有中继（Private Relay",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/540.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 9,
+      "title": "Anthropic 呼吁各国明年立法，强制先进 AI 模型接受独立机构驻场安全评估",
+      "desc": "IT之家 12 月 16 日消息，北京时间今天（16 日）凌晨，Anthropic 公布了七项原则，供各国政府立法强制先进 AI 模型接受独立安全评估时参考，并敦促政策制定者在 2027 年通过此类法律。 七项原则围绕 Anthropic ",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/539.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 10,
+      "title": "新型自复制病毒盯上 AI 编程助手，改个配置文件就能到处传染",
+      "desc": "IT之家 12 月 16 日消息，上周的一份报告中，Air Security 详细介绍了一种名为“AI-Hulud”的新型自复制计算机病毒。该病毒专门以编程智能体（coding agents）为攻击目标来进行传播。截至目前，该病毒的影响范围",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/538.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 11,
+      "title": "苹果为妙控键盘 / 鼠标等 Mac 配件更新固件，升级指纹处理等",
+      "desc": "IT之家 12 月 16 日消息，科技媒体 9to5Mac 今天（12 月 16 日）发布博文，报道称在发布 iOS 27.4 首个 Beta 开发者预览版同时， 苹果公司还同步面向妙控板、妙控键盘和妙控鼠标等 Mac 配件推送固件更新。 ",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/537.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 12,
+      "title": "保时捷将扩充 911 车系阵容，官方暗示新车“极具情感吸引力”",
+      "desc": "IT之家 12 月 16 日消息，当地时间 14 日，据《美国汽车新闻》报道，保时捷在“Sportwagenschmiede ’35”振兴战略中透露了一项颇为引人关注的产品计划，未来将推出 “极具情感吸引力”的 911 衍生车型 。 保时捷",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/536.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 13,
+      "title": "能开口聊天了，Anthropic 为 Claude Code 推出语音对话功能",
+      "desc": "IT之家 12 月 16 日消息，Claude Code 现在可以“开口说话”与你交流了，Anthropic 已向其付费订阅用户开放了 AI 编程工具 Claude Code 的语音对话 Beta 测试。 目前，Pro、Max、Ultra ",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/535.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 14,
+      "title": "IT早报 1216：DeepSeek 用华为加速卡算子效率升至 3.57 倍；曝小米 SU7 加长版 SU9 现身北京通州；曝红果短剧试水付费免广告...",
+      "desc": "“IT早报”时间，大家好，现在是 2026 年 12 月 16 日星期三，今天的重要科技资讯有： 1. 国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍 在 12 月 14 日发布的公告中，深度求索（",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/534.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 15,
+      "title": "既售卖芯片又提供资金，曝英伟达为甲骨文 AI 基建提供 157 亿美元融资",
+      "desc": "IT之家 12 月 16 日消息，当地时间 15 日，据 Semafor 报道，甲骨文本周披露的 157 亿美元 （IT之家注：现汇率约合 1,052.17 亿元人民币） 融资额度由英伟达提供。通过这笔交易，英伟达对 使用其芯片的 AI 基",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/533.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 16,
+      "title": "帮植物更卖力地“吃掉”二氧化碳：谷歌 Gemini 4 改造细菌固碳酶，最快提速 1.37 倍",
+      "desc": "IT之家 12 月 16 日消息，谷歌 DeepMind 昨日（12 月 15 日）发布 Gemini 4 的科研应用成果。研究人员通过智能体平台 Google Antigravity 调用 Gemini 4，已在量子物理、蛋白质结构预测、",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/517.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 17,
+      "title": "对标 Jev！英伟达推出其首款开源决策模型 Nemotron 3.5 Decision",
+      "desc": "IT之家 12 月 16 日消息，当地时间本周二，英伟达加入了发布“决策模型”的科技巨头行列，推出了 Nemotron 3.5 Decision，这是一款拥有 80 亿参数、权重开放且支持高度定制的模型。 据IT之家了解，决策模型专为简单、",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/532.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 18,
+      "title": "OpenAI 提议设立联邦 AI 监管机构，呼吁 AI 发展不能超过人类掌控能力",
+      "desc": "IT之家 12 月 16 日消息，据美联社报道，当地时间 15 日，OpenAI CEO 萨姆 · 奥尔特曼和总裁格雷格 · 布罗克曼将赴华盛顿，阐述在美国成立新的政府机构、协助监管 AI 技术的构想。 OpenAI 政策沟通负责人莉兹 ·",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/531.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 19,
+      "title": "谷歌发布 Gemini Decision 2 前沿决策模型：时延更低，定价不变",
+      "desc": "IT之家 12 月 16 日消息，谷歌 DeepMind 于当地时间 12 月 15 日发布了 Gemini Decision 2，这是其前沿决策模型的最新升级版本。目前，该模型已通过 Google AI Studio 中的 Gemini ",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/530.htm"
+    },
+    {
+      "source": "IT之家",
+      "rank": 20,
+      "title": "苹果 iOS 27.4 开发者 Beta 版更新汇总：Safari 支持图像搜索、iPhone Duo 壁纸配动态选项",
+      "desc": "IT之家 12 月 16 日消息，科技媒体 9to5Mac 今天（12 月 16 日）发布博文，梳理了苹果 iOS 27.4 首个开发者预览版 Beta 的更新内容， 主要是 Safari 地址栏新增了图像搜索功能。 一、Safari 浏览",
+      "heat": null,
+      "url": "https://www.ithome.com/1/042/529.htm"
+    },
+    {
+      "source": "少数派",
+      "rank": 1,
+      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+      "desc": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+      "heat": null,
+      "url": "https://sspai.com/post/120727"
+    },
+    {
+      "source": "少数派",
+      "rank": 2,
+      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+      "desc": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文",
+      "heat": null,
+      "url": "https://sspai.com/post/120587"
+    },
+    {
+      "source": "少数派",
+      "rank": 3,
+      "title": "这个跨年夜，来贵阳和科技一起过节",
+      "desc": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ... 查看全文",
+      "heat": null,
+      "url": "https://sspai.com/post/120730"
+    },
+    {
+      "source": "少数派",
+      "rank": 4,
+      "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+      "desc": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。 查看全文",
+      "heat": null,
+      "url": "https://sspai.com/post/118404"
+    },
+    {
+      "source": "少数派",
+      "rank": 5,
+      "title": "派早报：vivo 发布 vivo S70 系列新机等",
+      "desc": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ... 查看全文",
+      "heat": null,
+      "url": "https://sspai.com/post/120722"
+    },
+    {
+      "source": "少数派",
+      "rank": 6,
+      "title": "派评 | 近期值得关注的 App",
+      "desc": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+      "heat": null,
+      "url": "https://sspai.com/post/120675"
+    },
+    {
+      "source": "少数派",
+      "rank": 7,
+      "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+      "desc": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ... 查看全文",
+      "heat": null,
+      "url": "https://sspai.com/post/120661"
+    },
+    {
+      "source": "少数派",
+      "rank": 8,
+      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+      "desc": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ... 查看全文",
+      "heat": null,
+      "url": "https://sspai.com/post/120610"
+    },
+    {
+      "source": "少数派",
+      "rank": 9,
+      "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+      "desc": "民航局将充电宝 3C 要求扩大到境内始发国际航班 OpenAI 发布 GPT-6.3 Astra TGA 2026 奖项公布 澳大利亚青少年社交媒体禁令实施半年效果不佳 闲鱼禁售境外大模型账号及境内外 API、Token 中转服务 苹果计划",
+      "heat": null,
+      "url": "https://sspai.com/post/120643"
+    },
+    {
+      "source": "少数派",
+      "rank": 10,
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+      "desc": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？ 查看全文",
+      "heat": null,
+      "url": "https://sspai.com/post/118271"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 1,
+      "title": "Edge AI Daily 早报（12月16日）",
+      "desc": "英伟达暂停向中国客户发运L20、RTX Pro 5000/6000D等合规芯片并取消部分发货，出口管制由性能问题转为供应链信任问题；苹果Apple智能在中国上线并接入阿里千问，本地大模型首次进入系统级交互链路；OpenAI发布GPT-6.3",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8242107.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 2,
+      "title": "【钛晨报】新一代全国产超节点发布，提升中国算力供给能力；苹果Apple智能首批功能在中国上线；沪市中期分红已派发超6380亿元",
+      "desc": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》；1-11月国民经济运行情况一览：社零总额同比增长1.0%，规上工业增加值增长5.2%；腾讯CodeBuddy更名WorkBuddy Code，5.0版本发布；英伟达据悉允许",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8241929.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 3,
+      "title": "幕墙主业失速下的突围，恒尚节能5.5亿押注存储标的|并购一线",
+      "desc": "上市3年之后，恒尚节能寻找新的利润增长点。",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8242003.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 4,
+      "title": "DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent",
+      "desc": "DeepSeek confirmed for the first time that it had trained its model using Huawei chips.",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8241990.html",
+      "zh": "DeepSeek在华为芯片上训练模型，加速AI代理发展"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 5,
+      "title": "从制造到调用，187页报告，拆解中美算力布局",
+      "desc": "73倍、11倍和8倍。",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8239519.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 6,
+      "title": "溢价753%收购慧科高新70%股权，天承科技豪赌AI PCB电镀添加剂｜并购一线",
+      "desc": "交易对价5.46亿元，天承科技2025年营收才4.71亿元。",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8241782.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 7,
+      "title": "The Intrinsic Value of Corporate Venture Capital and Its Practical Dilemma",
+      "desc": "The value of CVC lies not in capital alone, but in structure, execution, and how it is perceived within the startup ecos",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8241726.html",
+      "zh": "企业风险投资的内在价值及其实践困境"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 8,
+      "title": "低位套现8.28亿，王兴连续减持理想汽车",
+      "desc": "王兴低位减持理想汽车。",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8240083.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 9,
+      "title": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
+      "desc": "字节旗下备受瞩目的手机智能体服务正式宣布下线，这场耗费真金白银的先锋探索为何会以退场告终。",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8239965.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 10,
+      "title": "从B站到无限谷，蔡懋想把AI男友做成Personal Agent",
+      "desc": "心动的情绪价值+柴米油盐的生活刚需。",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8239983.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 11,
+      "title": "闪存现货已跌两成，这波存储涨价还有多久？",
+      "desc": "NAND现货已回调两成多，DRAM合约价还在涨但涨幅收窄，HBM和服务器内存最紧。结合集邦预测和五家云厂商资本开支，拆开几种存储为什么走法不同，以及美光财报前后要盯的四件事。",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8241123.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 12,
+      "title": "拍立得相机纸崩盘，没加价囤货的年轻人赚大了",
+      "desc": "天亮了吗?",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8241615.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 13,
+      "title": "最热门的AI超创赛道，劝你先别碰",
+      "desc": "AI二创内容爆款频出背后，版权困境随之而来。华纳兄弟已对多个《哈利·波特》二创账号发出版权警告并要求下架内容；法律专家也指出，沿用原作角色设定、世界观和情节线，严格来说均存在侵权风险。",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8241614.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 14,
+      "title": "2026医疗器械年度成绩单：增长逻辑重写，六成融资额只进了四个赛道",
+      "desc": "行业的增长逻辑正从规模扩张与国产替代，转向临床价值、商业化能力与全球化竞争力的综合驱动。",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8241348.html"
+    },
+    {
+      "source": "钛媒体",
+      "rank": 15,
+      "title": "票价卷到19块8，滑雪终于不只是中产运动了",
+      "desc": "机票、雪票、教练都便宜了。",
+      "heat": null,
+      "url": "https://www.tmtpost.com/8241561.html"
+    }
+  ]
+}
